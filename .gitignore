@@ -1,0 +1,18 @@
+# Secrets
+.env
+.env.*
+
+# Logs
+*.log
+logs/
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Caches
+__pycache__/
+*.pyc
+.cache/
+.pytest_cache/
