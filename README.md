@@ -200,4 +200,4 @@ These were read from Anthropic's live pages on the date shown. If something fail
 
 MIT. See [LICENSE](LICENSE).
 
-Last updated: 2026-11-11
+Last updated: 2026-12-02
